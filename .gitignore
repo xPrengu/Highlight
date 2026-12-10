@@ -1,0 +1,17 @@
+*.iml
+.gradle/
+local.properties
+**/build/
+.idea/
+.DS_Store
+*.keystore
+*.jks
+*.f32
+*.part
+*.db
+*.db-shm
+*.db-wal
+android/.cxx/
+android/.externalNativeBuild/
+android/app/src/main/assets/models/
+
