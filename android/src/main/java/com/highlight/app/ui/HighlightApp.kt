@@ -451,7 +451,7 @@ private fun EmptyProjectScreen(onBack: () -> Unit, modifier: Modifier = Modifier
     }
 }
 
-@OptIn(UnstableApi::class)
+@UnstableApi
 @Composable
 private fun ProjectScreen(
     project: ProjectEntity,
