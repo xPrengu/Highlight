@@ -27,6 +27,13 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
       - name: Test, lint, and build APK
         run: ./gradlew --no-daemon testDebugUnitTest lintDebug assembleDebug
+      - name: Upload lint report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: highlight-lint-report
+          path: android/build/reports/lint-results-debug.html
+          if-no-files-found: ignore
       - uses: actions/upload-artifact@v4
         with:
           name: highlight-debug-apk
