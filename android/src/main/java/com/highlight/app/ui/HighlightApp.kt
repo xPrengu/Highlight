@@ -114,6 +114,7 @@ import java.util.Locale
 private enum class Destination { Home, Projects, Settings, Project }
 private data class PendingExport(val format: ExportFormat, val highlight: HighlightEntity?)
 
+@UnstableApi
 @Composable
 fun HighlightApp(viewModel: HighlightViewModel, onOpenYouTube: (String) -> Unit) {
     val context = LocalContext.current
